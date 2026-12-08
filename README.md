@@ -53,7 +53,7 @@ See the `screenshots/` folder for dashboard previews.
 
 ## Project Structure
 
-- `insurancequery.sql` — SQL analysis and validation queries
+- `Insurancequery.sql` — SQL analysis and validation queries
 - `insurance.pbix` — Power BI report
 - `Insurance.png` — Dashboard screenshots
 
